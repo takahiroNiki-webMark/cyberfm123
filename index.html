@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <title>SF Photo Frame</title>
-<meta name="description" content="ローカルの画像フォルダをSF風トランジションで切り替えるフォトフレームPWA。通信機能なし。">
+<meta name="description" content="High-Performance PWA Photo Frame with a Cyber-Tech Aesthetic">
 <link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#05070A">
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
@@ -137,16 +137,16 @@
 
 <canvas id="stage" aria-hidden="true"></canvas>
 <div id="clock">--:--</div>
-<div id="hint">右下のボタンから画像フォルダを選択してください</div>
+<div id="hint">Select an image folder using the button in the bottom-right.</div>
 
-<div id="dock" role="toolbar" aria-label="フォトフレーム操作">
-  <button class="ctrl" id="btnFolder" type="button" title="画像フォルダを選択" aria-label="画像フォルダを選択">
+<div id="dock" role="toolbar" aria-label="Controls">
+  <button class="ctrl" id="btnFolder" type="button" title="Select an image folder" aria-label="Select an image folder">
     <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
   </button>
-  <button class="ctrl active" id="btnClock" type="button" title="時計の表示切替" aria-label="時計の表示切替" aria-pressed="true">
+  <button class="ctrl active" id="btnClock" type="button" title="ClockSwitch" aria-label="ClockSwitch" aria-pressed="true">
     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
   </button>
-  <button class="ctrl" id="btnFullscreen" type="button" title="フルスクリーン切替" aria-label="フルスクリーン切替">
+  <button class="ctrl" id="btnFullscreen" type="button" title="FullscreenSwitch" aria-label="FullscreenSwitch">
     <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
   </button>
 </div>
